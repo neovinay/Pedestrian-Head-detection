@@ -1,0 +1,6 @@
+train: F:/Balaji/2025_major/AI/VTPAI02/train/images
+val: F:/Balaji/2025_major/AI/VTPAI02/valid/images
+test: F:/Balaji/2025_major/AI/VTPAI02/test/images
+
+nc: 1
+names: ['Head']
